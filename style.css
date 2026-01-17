@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+  }
+  
+body {
+background: #faf8ef;
+text-align: center;
+}
+
+h1 {
+font-size: 48px;
+margin-bottom: 20px;
+color: #776e65;
+}
+
+/* Board */
+#board {
+margin: 0 auto;
+border-collapse: separate;
+border-spacing: 10px;
+background: #bbada0;
+padding: 10px;
+border-radius: 10px;
+}
+
+/* Cells */
+#board td {
+width: 90px;
+height: 90px;
+background: #cdc1b4;
+border-radius: 6px;
+
+font-size: 32px;
+font-weight: bold;
+text-align: center;
+vertical-align: middle;
+
+color: #776e65;
+}
+
+/* Tile colors */
+#board td.tile-2    { background: #eee4da; }
+#board td.tile-4    { background: #ede0c8; }
+#board td.tile-8    { background: #f2b179; color: #f9f6f2; }
+#board td.tile-16   { background: #f59563; color: #f9f6f2; }
+#board td.tile-32   { background: #f67c5f; color: #f9f6f2; }
+#board td.tile-64   { background: #f65e3b; color: #f9f6f2; }
+#board td.tile-128  { background: #edcf72; color: #f9f6f2; font-size: 28px; }
+#board td.tile-256  { background: #edcc61; color: #f9f6f2; font-size: 28px; }
+#board td.tile-512  { background: #edc850; color: #f9f6f2; font-size: 28px; }
+#board td.tile-1024 { background: #edc53f; color: #f9f6f2; font-size: 24px; }
+#board td.tile-2048 { background: #edc22e; color: #f9f6f2; font-size: 24px; }
